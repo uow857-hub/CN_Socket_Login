@@ -1,4 +1,4 @@
-package Client;
+package other;
 
 import java.io.BufferedReader;
 

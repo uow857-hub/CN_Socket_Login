@@ -1,4 +1,4 @@
-package Server;
+package com.socket;
 
 import java.net.ServerSocket;
 import java.net.Socket;

@@ -1,4 +1,4 @@
-package Server.service;
+package com.socket;
 
 import java.io.PrintWriter;
 import java.util.Map;

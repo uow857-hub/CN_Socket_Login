@@ -1,4 +1,4 @@
-package web;
+package com.servlet;
 
 import javax.servlet.annotation.WebServlet;
 import javax.servlet.http.*;
@@ -7,7 +7,7 @@ import java.io.IOException;
 import java.io.InputStreamReader;
 import java.net.Socket;
 
-@WebServlet("/receive")
+@WebServlet("/receive")//按钮 映射
 public class ReceiveServlet extends HttpServlet {
 
     @Override
@@ -17,7 +17,7 @@ public class ReceiveServlet extends HttpServlet {
         resp.setCharacterEncoding("UTF-8");
 
         HttpSession session = req.getSession();
-        Socket socket = (Socket) session.getAttribute("userSocket");
+        Socket socket = (Socket) session.getAttribute("userSocket");//获取
 
         // 如果 Socket 丢失或关闭，直接返回
         if (socket == null || socket.isClosed()) {

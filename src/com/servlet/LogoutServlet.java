@@ -1,4 +1,4 @@
-package web;
+package com.servlet;
 
 import javax.servlet.annotation.WebServlet;
 import javax.servlet.http.*;
@@ -14,7 +14,7 @@ public class LogoutServlet extends HttpServlet {
             new PrintWriter(s.getOutputStream(), true).println("QUIT,ALL,ALL");
             s.close();
         }
-        session.invalidate();
+        session.invalidate();//注销当前会话
         resp.sendRedirect("login.jsp");
     }
 }

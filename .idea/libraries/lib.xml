@@ -2,6 +2,7 @@
   <library name="lib">
     <CLASSES>
       <root url="file://$PROJECT_DIR$/../../../Program Files/apache-tomcat-9.0.113/lib" />
+      <root url="jar://$PROJECT_DIR$/../../../Program Files/dev-tools/mysql-connector-j-9.5.0/mysql-connector-j-9.5.0/mysql-connector-j-9.5.0.jar!/" />
     </CLASSES>
     <JAVADOC />
     <SOURCES />

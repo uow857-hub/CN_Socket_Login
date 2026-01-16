@@ -1,4 +1,4 @@
-package web;
+package com.servlet;
 
 import javax.servlet.annotation.WebServlet;
 import javax.servlet.http.*;
@@ -9,7 +9,7 @@ import java.net.Socket;
 public class SendServlet extends HttpServlet {
     protected void doPost(HttpServletRequest req, HttpServletResponse resp) throws IOException {
         req.setCharacterEncoding("UTF-8");
-        String msg = req.getParameter("msg");
+        String msg = req.getParameter("msg");//获取此参数
         String target = req.getParameter("target");
 
         HttpSession session = req.getSession();

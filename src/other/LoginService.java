@@ -1,4 +1,4 @@
-package Server.service;
+package other;
 import java.util.Map;
 import java.util.HashMap;
 public class LoginService {
@@ -11,8 +11,8 @@ public class LoginService {
         users.put("user3", "111");
     }
 
+    // 在 other.LoginService 类中
     public static boolean checkLogin(String username, String password) {
-        return users.containsKey(username)
-                && users.get(username).equals(password);
+        return new com.dao.UserDAO().login(username, password);
     }
 }
